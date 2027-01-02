@@ -1,11 +1,10 @@
 # Gramarye
+Play and comment at https://seanryanhoffman.itch.io/gramarye
 
-You're a wizard with a staff, a spellbook and a bag of forty rune stones, going down into a dark place. Runes make spells, spells make combinations, and combinations get out of hand.
+You are an eccentric wizard who has heard word of a great evil growing. Venture down into the ever changing dungeon, refining your amulets and bag of runes to cast powerful spells.
 
-**Play in the browser, on a computer:** https://seanryanhoffman.github.io/gramarye/
+There is a tutorial in the main menu and a guidebook in settings (spoilers). Everything is free, try your best to fill up your spellbook and max out the shops!
 
-**Download it** for Windows, Mac or Linux: [the newest version](https://github.com/seanryanhoffman/gramarye/releases/latest). It needs no internet, and it asks before it updates.
-
-**Something broken?** [Say what happened](https://github.com/seanryanhoffman/gramarye/issues).
+This is a playtest, although the game is mostly in a finished state there are likely many balancings, bugs, and strange occurrences to be fixed. Any feedback will be considered!
 
 This page holds the finished game and its downloads.
