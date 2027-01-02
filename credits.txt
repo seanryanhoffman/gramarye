@@ -1,0 +1,33 @@
+GRAMARYE: CREDITS
+
+The letters
+
+Times at 10, 12, 18 and 24 pixels, from the X11 bitmap fonts.
+
+Copyright 1984-1989, 1994 Adobe Systems Incorporated.
+Copyright 1988, 1994 Digital Equipment Corporation.
+
+Permission to use, copy, modify, distribute and sell this software and its
+documentation for any purpose and without fee is hereby granted, provided that
+the above copyright notices appear in all copies and that both those copyright
+notices and this permission notice appear in supporting documentation, and that
+the names of Adobe Systems and Digital Equipment Corporation not be used in
+advertising or publicity pertaining to distribution of the software without
+specific, written prior permission. Adobe Systems and Digital Equipment
+Corporation make no representations about the suitability of this software for
+any purpose. It is provided "as is" without express or implied warranty.
+
+The instruments
+
+Two libraries by Versilian Studios, both public domain (CC0 1.0):
+  VSCO 2 Community Edition             https://github.com/sgossner/VSCO-2-CE
+  Versilian Community Sample Library   https://github.com/sgossner/VCSL
+
+Every other sound
+
+All public domain (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/):
+  Impact, RPG, casino and sci-fi sounds by Kenney   https://kenney.nl
+  Recordings by many authors on OpenGameArt         https://opengameart.org
+  Recordings by many authors on Freesound,
+  by way of FSD50K (only the clips it marks CC0)    https://zenodo.org/records/4060432
+  SFX Kit by Wyzowl                                 https://github.com/wyzowl/sfx-kit
